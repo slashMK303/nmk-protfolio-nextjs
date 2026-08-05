@@ -4,7 +4,7 @@ export const experiences = [
         role: "Intern Programming",
         company: "Gamelab Indonesia",
         period: "Jan 2022 - Apr 2022",
-        image: "https://media.licdn.com/dms/image/v2/D562DAQFMDXjKemhD-g/profile-treasury-document-images_1280/profile-treasury-document-images_1280/1/1737175900745?e=1785369600&v=beta&t=z5HeryQiUqqVgMwSsVX0qEwsV0hA61XiGcbCDftNkh4",
+        image: "https://media.licdn.com/dms/image/v2/D562DAQG7p3RGKQ-aEQ/profile-treasury-image-shrink_1280_1280/B56Z9t2eXUKUAY-/0/1784254425154?e=1786514400&v=beta&t=FHMyzVuidBCB6AtEOXJjnky3N8xx9d67mC5FdbDwDD4",
         type: "Internship",
         description: "Designed and developed logic, mechanics, and interactive web-based game flows using JavaScript, while actively collaborating to optimize functionality and user experience across multiple game projects.",
         highlights: [
