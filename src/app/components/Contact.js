@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useRef } from 'react';
+import { useState, useRef, useCallback } from 'react';
 import { motion } from 'framer-motion';
 import { Turnstile } from '@marsidev/react-turnstile';
 import Toast from './Toast';
@@ -15,8 +15,28 @@ export default function Contact() {
     const handleChange = (e) =>
         setFormData({ ...formData, [e.target.name]: e.target.value });
 
+    const resetCaptcha = useCallback(() => {
+        turnstileRef.current?.reset();
+        setCaptchaToken(null);
+    }, []);
+
     const onCaptchaSuccess = (token) => {
         setCaptchaToken(token);
+    };
+
+    const onCaptchaError = () => {
+        setCaptchaToken(null);
+        setToast({ message: 'Verifikasi keamanan gagal. Silakan coba lagi.', type: 'error' });
+    };
+
+    const onCaptchaExpire = () => {
+        resetCaptcha();
+        setToast({ message: 'Verifikasi keamanan kedaluwarsa. Silakan ulangi verifikasi.', type: 'error' });
+    };
+
+    const onCaptchaTimeout = () => {
+        resetCaptcha();
+        setToast({ message: 'Waktu verifikasi habis. Silakan ulangi verifikasi.', type: 'error' });
     };
 
     const handleSubmit = async (e) => {
@@ -41,13 +61,11 @@ export default function Contact() {
 
             if (!res.ok) {
                 setToast({ message: result.error || 'Gagal mengirim pesan.', type: 'error' });
-                turnstileRef.current?.reset();
-                setCaptchaToken(null);
+                resetCaptcha();
             } else {
                 setToast({ message: 'Pesan berhasil dikirim!', type: 'success' });
                 setFormData({ name: '', email: '', message: '' });
-                turnstileRef.current?.reset();
-                setCaptchaToken(null);
+                resetCaptcha();
             }
         } catch (err) {
             setToast({ message: 'Terjadi kesalahan saat mengirim pesan.', type: 'error' });
@@ -115,6 +133,9 @@ export default function Contact() {
                                 ref={turnstileRef}
                                 siteKey={process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY || "1x00000000000000000000AA"}
                                 onSuccess={onCaptchaSuccess}
+                                onError={onCaptchaError}
+                                onExpire={onCaptchaExpire}
+                                onTimeout={onCaptchaTimeout}
                                 options={{ theme: 'dark' }}
                             />
                         </div>
