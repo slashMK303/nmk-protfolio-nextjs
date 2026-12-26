@@ -47,7 +47,7 @@ export const metadata = {
         siteName: "Nanang Marvin Kurniawan",
         images: [
             {
-                url: "/img/hero.webp",
+                url: "/img/website.png",
                 width: 1200,
                 height: 630,
                 alt: "Nanang Marvin Kurniawan",
@@ -61,7 +61,7 @@ export const metadata = {
         title: "Nanang Marvin Kurniawan | Web Developer",
         description:
             "Portfolio showcasing web development projects by Nanang Marvin Kurniawan.",
-        images: ["/img/hero.webp"],
+        images: ["/img/website.png"],
     },
 };
 
