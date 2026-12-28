@@ -27,6 +27,22 @@ const nextConfig = {
                 { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
                 { key: 'Cross-Origin-Opener-Policy', value: 'same-origin' },
             ],
+        }, {
+            source: '/',
+            headers: [
+                {
+                    key: 'Link',
+                    value: '</llms.txt>; rel="describedby", </api/markdown?path=%2F>; rel="alternate"; type="text/markdown"',
+                },
+            ],
+        }, {
+            source: '/works',
+            headers: [
+                {
+                    key: 'Link',
+                    value: '</llms.txt>; rel="describedby", </api/markdown?path=%2Fworks>; rel="alternate"; type="text/markdown"',
+                },
+            ],
         }];
     },
     images: {
