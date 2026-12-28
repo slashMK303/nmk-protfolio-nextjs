@@ -1,0 +1,25 @@
+# Nanang Marvin Kurniawan
+
+> Personal portfolio of Nanang Marvin Kurniawan, a web developer. The site presents projects, work experience, technical skills, and contact information.
+
+## Pages
+
+- [Home](https://nanangmarvin.my.id/): Profile, featured projects, work experience, skills, and contact form.
+- [Works](https://nanangmarvin.my.id/works): Portfolio projects and their descriptions.
+
+## Selected projects
+
+- Vin POS: An offline-first mobile point-of-sale application. [Project details](https://nanangmarvin.my.id/works).
+- Naraf Prem: A digital services website. [Project details](https://nanangmarvin.my.id/works).
+- ActivFlow: A UML modeling web application. [Project details](https://nanangmarvin.my.id/works).
+- Vin Top Up: A top-up website. [Project details](https://nanangmarvin.my.id/works).
+
+## Profiles and contact
+
+- [GitHub](https://github.com/slashMK303)
+- [LinkedIn](https://www.linkedin.com/in/nanang-marvin-kurniawan-343a762a9/)
+- [Contact form](https://nanangmarvin.my.id/#contact)
+
+## Citation
+
+When citing information from this portfolio, link to the relevant page above. Check the page for the current project details.

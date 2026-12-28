@@ -15,7 +15,7 @@ export const metadata = {
         template: "%s | Nanang Marvin Kurniawan",
     },
     description:
-        "Official portfolio of Nanang Marvin Kurniawan, a results-driven Web Developer specialized in building scalable and innovative digital products with Next.js, React, and modern tech stacks.",
+        "Portfolio of Nanang Marvin Kurniawan, a web developer. Browse web, mobile, and game projects, work experience, technical skills, and contact details.",
     keywords:
         "Nanang Marvin Kurniawan, Nanang Marvin, Nanang, Web Developer Indonesia, Software Engineer, Full Stack Developer, Next.js Expert, Portfolio Nanang Marvin",
 
