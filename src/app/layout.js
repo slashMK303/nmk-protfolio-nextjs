@@ -116,38 +116,6 @@ export default function RootLayout({ children }) {
         author: { "@type": "Person", name: "Nanang Marvin Kurniawan" },
     };
 
-    // FAQ Schema - Dioptimalkan untuk "Conversational AI" (GEO)
-    const faqSchema = {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        mainEntity: [
-            {
-                "@type": "Question",
-                name: "Siapa itu Nanang Marvin Kurniawan?",
-                acceptedAnswer: {
-                    "@type": "Answer",
-                    text: "Nanang Marvin Kurniawan adalah seorang Web Developer profesional yang berfokus pada pengembangan aplikasi web modern menggunakan ekosistem React dan Next.js. Ia dikenal karena kemampuannya membangun produk digital yang inovatif dan user-friendly.",
-                },
-            },
-            {
-                "@type": "Question",
-                name: "Apar saja keahlian teknis yang dimiliki Nanang Marvin?",
-                acceptedAnswer: {
-                    "@type": "Answer",
-                    text: "Nanang memiliki keahlian mendalam di bidang Frontend (Next.js, React, Tailwind CSS) dan Backend (Node.js, Laravel). Ia juga mahir dalam pengembangan game menggunakan Unity serta perancangan antarmuka UI/UX.",
-                },
-            },
-            {
-                "@type": "Question",
-                name: "Apa saja proyek unggulan yang pernah dikerjakan Nanang Marvin?",
-                acceptedAnswer: {
-                    "@type": "Answer",
-                    text: "Beberapa proyek utamanya meliputi Vin POS (aplikasi kasir POS mobile offline-first), Vin Top Up (platform top-up game), dan ActivFlow (SaaS pemodelan UML cerdas).",
-                },
-            },
-        ],
-    };
-
     // Breadcrumb Schema
     const breadcrumbSchema = {
         "@context": "https://schema.org",
@@ -184,10 +152,6 @@ export default function RootLayout({ children }) {
                 <script
                     type="application/ld+json"
                     dangerouslySetInnerHTML={formatLdJson(websiteSchema)}
-                />
-                <script
-                    type="application/ld+json"
-                    dangerouslySetInnerHTML={formatLdJson(faqSchema)}
                 />
                 <script
                     type="application/ld+json"

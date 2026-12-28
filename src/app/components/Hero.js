@@ -10,10 +10,12 @@ export default function Hero() {
     // const { done } = useLoading();
     return (
         <section className="min-h-screen flex flex-col justify-center items-center bg-[#e8e8e3] text-gray-800 px-4 md:px-8 py-16">
-            <div className="w-full flex items-center justify-center text-center mb-16 md:mb-24">
+            <h1 className="w-full flex items-center justify-center text-center mb-16 md:mb-24">
+                <span className="sr-only">Nanang Marvin Kurniawan, Web Developer</span>
                 <svg
                     viewBox="0 0 1430 200"
                     className="w-screen h-auto"
+                    aria-hidden="true"
                 >
                     <text
                         x="50%"
@@ -28,7 +30,7 @@ export default function Hero() {
                         NANANG MARVIN
                     </text>
                 </svg>
-            </div>
+            </h1>
 
             <div className="w-full grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 items-start">
                 <div className="md:col-span-1 text-center md:text-left">
